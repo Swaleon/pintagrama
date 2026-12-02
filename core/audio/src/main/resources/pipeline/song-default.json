@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "_comment": "Song pipeline of the app. Each stage names an implementation (type) and its settings. Instrument ids are those of core:music Instruments, plus 'drums'.",
+  "sampleRate": 22050,
+  "tuningHz": 440.0,
+  "separator": {"type": "service"},
+  "detector": {
+    "type": "four-stems",
+    "map": {"vocals": "voice", "other": "piano", "bass": "bass-electric", "drums": "drums"}
+  },
+  "transcribers": {
+    "voice": {"type": "pyin", "lowestHz": 65.0, "highestHz": 1050.0},
+    "piano": {"type": "basic-pitch"},
+    "bass-electric": {"type": "pyin", "lowestHz": 35.0, "highestHz": 400.0},
+    "drums": {"type": "drum-pieces", "midi": {"kick": 36, "snare": 40, "toms": 38, "hihat": 43, "cymbals": 46}}
+  },
+  "fallbacks": {
+    "piano": {"type": "pyin", "lowestHz": 65.0, "highestHz": 1050.0}
+  },
+  "fusion": {"type": "none"},
+  "splitStaves": {"piano": 60},
+  "quantizer": {"type": "grid"}
+}

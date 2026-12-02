@@ -1,0 +1,24 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+*.apk
+*.aab
+
+# Separation service
+.venv/
+__pycache__/
+.pytest_cache/
+models.json
+.venv311/
+tools/compact-model/.pytest_cache/
+
+# Documentación de terceros (solo consulta local)
+reference/notation-docs/
+
+# Notas de trabajo locales
+CLAUDE.md
+NOTES.md

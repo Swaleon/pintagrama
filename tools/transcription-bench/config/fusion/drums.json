@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "bass": {
+    "enabled": false,
+    "ids": [
+      "bass-electric",
+      "double-bass"
+    ],
+    "belowPerMinute": 20,
+    "toleranceMs": 60
+  },
+  "drums": {
+    "enabled": true,
+    "id": "drums",
+    "toleranceMs": 50,
+    "onlyBelowShare": 0.7
+  },
+  "other": {
+    "enabled": false,
+    "candidateIds": [
+      "piano"
+    ],
+    "targetId": "piano",
+    "toleranceMs": 50
+  }
+}

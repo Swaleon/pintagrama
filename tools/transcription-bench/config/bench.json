@@ -1,0 +1,214 @@
+{
+  "name": "babyslakh-v1",
+  "dataset": {
+    "name": "BabySlakh (first 20 tracks of Slakh2100)",
+    "root": "C:/pintagrama-tools/data/babyslakh/babyslakh_16k",
+    "tracks": [
+      "Track00001",
+      "Track00003",
+      "Track00006",
+      "Track00009",
+      "Track00012",
+      "Track00015"
+    ],
+    "segment": {
+      "start_s": 30.0,
+      "duration_s": 60.0
+    }
+  },
+  "work_dir": "C:/pintagrama-tools/bench-work",
+  "tools": {
+    "bench_python": "C:/pintagrama/tools/transcription-bench/.venv/Scripts/python.exe",
+    "separation_python": "C:/pintagrama/tools/separation-server/.venv/Scripts/python.exe",
+    "gradle": "%USERPROFILE%/Downloads/gradle-dl/x/gradle-8.9/bin/gradle.bat",
+    "java_home": "C:/Program Files/Eclipse Adoptium/jdk-17.0.20.101-hotspot",
+    "gradle_user_home": "C:/gradle-home",
+    "project_dir": "C:/pintagrama",
+    "basic_pitch_model": "C:/pintagrama/app/src/main/assets/models/nmp.tflite",
+    "mv2h_bin": "C:/pintagrama-tools/mv2h/src/bin"
+  },
+  "metrics": {
+    "onset_tolerance_s": 0.05,
+    "pitch_tolerance_cents": 50.0,
+    "offset_ratio": 0.2,
+    "offset_min_tolerance_s": 0.05,
+    "drum_onset_tolerance_s": 0.05,
+    "detection_min_notes": 8,
+    "loose_onset_tolerance_s": 0.1
+  },
+  "taxonomy": {
+    "note": "Slakh inst_class -> coarse class used for instrument detection and per-instrument reports.",
+    "class_map": {
+      "Piano": "piano",
+      "Guitar": "guitar",
+      "Bass": "bass",
+      "Drums": "drums",
+      "Strings": "strings",
+      "Strings (continued)": "strings",
+      "Organ": "organ",
+      "Reed": "winds",
+      "Pipe": "winds",
+      "Brass": "winds",
+      "Synth Lead": "synth",
+      "Synth Pad": "synth",
+      "Chromatic Percussion": "tuned-percussion",
+      "Ethnic": "other",
+      "Percussive": "other",
+      "Sound Effects": "other",
+      "Sound effects": "other"
+    },
+    "default_class": "other",
+    "pitch_offset_note": "Slakh renders bass and organ patches one octave below their MIDI note numbers (measured on babyslakh-v1: 69%/65% of notes match at -12 semitones against 27%/10% at 0, while piano and guitar match at 0). The reference is shifted to the sounding pitch.",
+    "pitch_offset_by_class": {
+      "bass": -12,
+      "organ": -12
+    },
+    "stem_of_class": {
+      "bass": "bass",
+      "drums": "drums"
+    },
+    "default_stem": "other"
+  },
+  "variants": {
+    "_note": "Alternative separation setups, run with: pintabench.run separate|baseline --variant <name>. They write stems-<name>/ and baseline-stems-<name>. Needs the separation server's models.json (see tools/separation-server/LICENSES.md).",
+    "roformer": {
+      "python": "C:/pintagrama/tools/separation-server/.venv311/Scripts/python.exe",
+      "models_json": "C:/pintagrama/tools/separation-server/models.json",
+      "model": "roformer-4stem",
+      "drum_pieces": true
+    },
+    "demucs-drumpieces": {
+      "python": "C:/pintagrama/tools/separation-server/.venv311/Scripts/python.exe",
+      "models_json": "C:/pintagrama/tools/separation-server/models.json",
+      "model": "reuse",
+      "reuse_stems_from": "stems",
+      "drum_pieces": true
+    },
+    "muscriptor-small": {
+      "python": "C:/pintagrama/tools/separation-server/.venv311/Scripts/python.exe",
+      "models_json": "C:/pintagrama/tools/separation-server/models.json",
+      "engine": "muscriptor-small"
+    },
+    "bass-only": {
+      "fusion": {
+        "engine": "muscriptor-small",
+        "candidates": "baseline_stems-demucs-drumpieces.json",
+        "rules": "config/fusion/bass.json"
+      }
+    },
+    "bass-drums": {
+      "fusion": {
+        "engine": "muscriptor-small",
+        "candidates": "baseline_stems-demucs-drumpieces.json",
+        "rules": "config/fusion/bass-drums.json"
+      }
+    },
+    "bass-drums-other": {
+      "fusion": {
+        "engine": "muscriptor-small",
+        "candidates": "baseline_stems-demucs-drumpieces.json",
+        "rules": "config/fusion/all.json"
+      }
+    },
+    "drums-only": {
+      "fusion": {
+        "engine": "muscriptor-small",
+        "candidates": "baseline_stems-demucs-drumpieces.json",
+        "rules": "config/fusion/drums.json"
+      }
+    },
+    "drums-always": {
+      "fusion": {
+        "engine": "muscriptor-small",
+        "candidates": "baseline_stems-demucs-drumpieces.json",
+        "rules": "config/fusion/drums-always.json"
+      }
+    },
+    "bass-roformer-stems": {
+      "fusion": {
+        "engine": "muscriptor-small",
+        "candidates": "baseline_stems-roformer.json",
+        "rules": "config/fusion/bass.json"
+      }
+    },
+    "no-fusion": {
+      "fusion": {
+        "engine": "muscriptor-small",
+        "candidates": "baseline_stems-demucs-drumpieces.json",
+        "rules": "config/fusion/none.json"
+      }
+    },
+    "muscriptor-medium": {
+      "python": "C:/pintagrama/tools/separation-server/.venv311/Scripts/python.exe",
+      "models_json": "C:/pintagrama/tools/separation-server/models.json",
+      "engine": "muscriptor-medium"
+    }
+  },
+  "baseline": {
+    "note": "The classes each instrument id counts as. The shipped song pipeline names only voice, piano, bass-electric and drums; the whole-mix engine can name more.",
+    "instrument_to_class": {
+      "voice": "vocals",
+      "piano": "piano",
+      "bass-electric": "bass",
+      "drums": "drums",
+      "guitar-steel": "guitar",
+      "guitar-nylon": "guitar",
+      "guitar-electric": "guitar",
+      "ukulele": "guitar",
+      "double-bass": "bass",
+      "violin": "strings",
+      "viola": "strings",
+      "cello": "strings",
+      "harp": "strings",
+      "flute": "winds",
+      "piccolo": "winds",
+      "oboe": "winds",
+      "clarinet-bb": "winds",
+      "clarinet-a": "winds",
+      "bassoon": "winds",
+      "sax-soprano": "winds",
+      "sax-alto": "winds",
+      "sax-tenor": "winds",
+      "sax-baritone": "winds",
+      "trumpet-bb": "winds",
+      "horn-f": "winds",
+      "trombone": "winds",
+      "tuba": "winds",
+      "xylophone": "tuned-percussion",
+      "organ": "organ",
+      "piano-electric": "piano",
+      "guitar-distorted": "guitar",
+      "string-ensemble": "strings",
+      "brass-section": "winds",
+      "english-horn": "winds",
+      "vibraphone": "tuned-percussion",
+      "glockenspiel": "tuned-percussion",
+      "celesta": "tuned-percussion",
+      "tubular-bells": "tuned-percussion",
+      "synth-lead": "synth",
+      "synth-pad": "synth",
+      "timpani": "other"
+    }
+  },
+  "tab": {
+    "_note": "GuitarSet (CC BY 4.0, zenodo 3371780): string-level annotation of solo and comping guitar, standard tuning. Players 00-03 tune the fingering costs, 04-05 are held out.",
+    "annotation_zip": "C:/pintagrama-tools/data/guitarset/annotation.zip",
+    "annotation_dir": "C:/pintagrama-tools/data/guitarset/annotation",
+    "tuning": [
+      40,
+      45,
+      50,
+      55,
+      59,
+      64
+    ],
+    "train_players": [
+      "00",
+      "01",
+      "02",
+      "03"
+    ],
+    "chord_window_s": 0.05,
+    "playable_span": 5
+  }
+}

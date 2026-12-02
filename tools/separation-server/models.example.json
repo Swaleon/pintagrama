@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "_comment": "Copia este archivo a models.json y arranca con: run_server.ps1 --models models.json --model roformer-4stem. Los checkpoints no se descargan solos: cada uno tiene su licencia (ver LICENSES.md) y el modelo y la configuración deben ser los de su ficha.",
+  "separators": {
+    "roformer-4stem": {
+      "architecture": "bs_roformer",
+      "checkpoint": "C:/pintagrama-tools/models/model_bs_roformer_ep_17_sdr_9.6568.ckpt",
+      "config": "C:/pintagrama-tools/models/config_bs_roformer_384_8_2_485100.yaml"
+    }
+  },
+  "drumPieces": {
+    "_comment": "architecture: demucs (p. ej. DrumSep de inagoy; nombres de pieza del propio modelo), bs_roformer o mel_band_roformer (con sampleRate, chunkSize, overlap, stems y model)",
+    "architecture": "demucs",
+    "pieceNames": {
+      "bombo": "kick",
+      "redoblante": "snare",
+      "platillos": "cymbals"
+    },
+    "checkpoint": "C:/pintagrama-tools/models/model_drumsep.th"
+  },
+  "compactDrums": {
+    "_comment": "Opcional. Modelo compacto de tools/compact-model (datos sintéticos propios): con ?engine=…&compactDrums=1 une sus golpes de batería a los del motor. Hace falta torch en el entorno del servicio.",
+    "checkpoint": "C:/pintagrama-tools/compact/run1/best.pt",
+    "toleranceSec": 0.05
+  },
+  "engines": {
+    "muscriptor-small": {
+      "weights": "small",
+      "_comment": "small | medium | large | ruta a un .safetensors. Pesos CC BY-NC 4.0 con acceso por login en Hugging Face (hf auth login). Solo uso personal y solo con música sobre la que tengas derechos."
+    }
+  }
+}

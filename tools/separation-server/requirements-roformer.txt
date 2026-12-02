@@ -1,0 +1,4 @@
+# Separador RoFormer y piezas de batería (sobre el entorno de Demucs). Versión que carga exactamente el checkpoint de ZFTurbo (1.2.4 cambió la arquitectura y no sirve).
+# Los pesos (checkpoints) NO van incluidos: ver models.example.json y el manifiesto de licencias.
+bs-roformer==0.4.1
+pyyaml==6.0.3

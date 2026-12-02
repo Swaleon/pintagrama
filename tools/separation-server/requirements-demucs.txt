@@ -1,0 +1,4 @@
+﻿# Separación real (pesado: PyTorch y el modelo ocupan unos 2-3 GB). Necesita Python 3.9 a 3.12.
+demucs>=4.0.1
+torch>=2.1
+torchaudio>=2.1

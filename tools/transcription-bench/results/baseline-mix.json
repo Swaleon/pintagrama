@@ -1,0 +1,239 @@
+{
+ "system": "baseline-mix",
+ "bench": "babyslakh-v1",
+ "tracks": {
+  "Track00001": {
+   "any_pitched": {
+    "n_ref": 437,
+    "n_est": 542,
+    "onset": {
+     "p": 0.46309963099630996,
+     "r": 0.5743707093821511,
+     "f": 0.5127681307456587,
+     "matched": 251
+    },
+    "onset_offset": {
+     "p": 0.21955719557195572,
+     "r": 0.2723112128146453,
+     "f": 0.2431052093973442,
+     "matched": 119
+    }
+   },
+   "recall_by_class": {
+    "bass": {
+     "n_ref": 81,
+     "recall_onset": 0.8641975308641975
+    },
+    "guitar": {
+     "n_ref": 69,
+     "recall_onset": 0.3333333333333333
+    },
+    "organ": {
+     "n_ref": 183,
+     "recall_onset": 0.6338797814207651
+    },
+    "piano": {
+     "n_ref": 97,
+     "recall_onset": 0.6391752577319587
+    },
+    "strings": {
+     "n_ref": 7,
+     "recall_onset": 0.14285714285714285
+    }
+   }
+  },
+  "Track00003": {
+   "any_pitched": {
+    "n_ref": 1799,
+    "n_est": 1044,
+    "onset": {
+     "p": 0.6101532567049809,
+     "r": 0.3540856031128405,
+     "f": 0.4481181850158284,
+     "matched": 637
+    },
+    "onset_offset": {
+     "p": 0.3017241379310345,
+     "r": 0.17509727626459143,
+     "f": 0.22159690467815688,
+     "matched": 315
+    }
+   },
+   "recall_by_class": {
+    "bass": {
+     "n_ref": 156,
+     "recall_onset": 0.6217948717948718
+    },
+    "guitar": {
+     "n_ref": 1015,
+     "recall_onset": 0.4039408866995074
+    },
+    "piano": {
+     "n_ref": 628,
+     "recall_onset": 0.39331210191082805
+    }
+   }
+  },
+  "Track00006": {
+   "any_pitched": {
+    "n_ref": 563,
+    "n_est": 751,
+    "onset": {
+     "p": 0.30492676431424764,
+     "r": 0.4067495559502664,
+     "f": 0.3485540334855403,
+     "matched": 229
+    },
+    "onset_offset": {
+     "p": 0.1278295605858855,
+     "r": 0.1705150976909414,
+     "f": 0.14611872146118723,
+     "matched": 96
+    }
+   },
+   "recall_by_class": {
+    "bass": {
+     "n_ref": 99,
+     "recall_onset": 0.5656565656565656
+    },
+    "guitar": {
+     "n_ref": 104,
+     "recall_onset": 0.33653846153846156
+    },
+    "piano": {
+     "n_ref": 204,
+     "recall_onset": 0.5686274509803921
+    },
+    "strings": {
+     "n_ref": 47,
+     "recall_onset": 0.14893617021276595
+    },
+    "winds": {
+     "n_ref": 109,
+     "recall_onset": 0.3211009174311927
+    }
+   }
+  },
+  "Track00009": {
+   "any_pitched": {
+    "n_ref": 1064,
+    "n_est": 837,
+    "onset": {
+     "p": 0.5483870967741935,
+     "r": 0.43139097744360905,
+     "f": 0.48290373487638083,
+     "matched": 459
+    },
+    "onset_offset": {
+     "p": 0.07048984468339307,
+     "r": 0.05545112781954887,
+     "f": 0.06207259337190951,
+     "matched": 59
+    }
+   },
+   "recall_by_class": {
+    "bass": {
+     "n_ref": 88,
+     "recall_onset": 0.5909090909090909
+    },
+    "guitar": {
+     "n_ref": 195,
+     "recall_onset": 0.24615384615384617
+    },
+    "piano": {
+     "n_ref": 308,
+     "recall_onset": 0.8474025974025974
+    },
+    "strings": {
+     "n_ref": 233,
+     "recall_onset": 0.15021459227467812
+    },
+    "tuned-percussion": {
+     "n_ref": 153,
+     "recall_onset": 0.3790849673202614
+    },
+    "winds": {
+     "n_ref": 87,
+     "recall_onset": 0.21839080459770116
+    }
+   }
+  },
+  "Track00012": {
+   "any_pitched": {
+    "n_ref": 1129,
+    "n_est": 873,
+    "onset": {
+     "p": 0.5738831615120275,
+     "r": 0.4437555358724535,
+     "f": 0.5004995004995005,
+     "matched": 501
+    },
+    "onset_offset": {
+     "p": 0.2279495990836197,
+     "r": 0.1762621789193977,
+     "f": 0.1988011988011988,
+     "matched": 199
+    }
+   },
+   "recall_by_class": {
+    "bass": {
+     "n_ref": 218,
+     "recall_onset": 0.7155963302752294
+    },
+    "guitar": {
+     "n_ref": 460,
+     "recall_onset": 0.5478260869565217
+    },
+    "piano": {
+     "n_ref": 251,
+     "recall_onset": 0.2908366533864542
+    },
+    "strings": {
+     "n_ref": 200,
+     "recall_onset": 0.555
+    }
+   }
+  },
+  "Track00015": {
+   "any_pitched": {
+    "n_ref": 523,
+    "n_est": 641,
+    "onset": {
+     "p": 0.2823712948517941,
+     "r": 0.34608030592734224,
+     "f": 0.31099656357388317,
+     "matched": 181
+    },
+    "onset_offset": {
+     "p": 0.08268330733229329,
+     "r": 0.10133843212237094,
+     "f": 0.09106529209621994,
+     "matched": 53
+    }
+   },
+   "recall_by_class": {
+    "bass": {
+     "n_ref": 65,
+     "recall_onset": 0.8923076923076924
+    },
+    "piano": {
+     "n_ref": 297,
+     "recall_onset": 0.3602693602693603
+    },
+    "strings": {
+     "n_ref": 161,
+     "recall_onset": 0.17391304347826086
+    }
+   }
+  }
+ },
+ "summary": {
+  "any_pitched_onset_f1": 0.43397335803279863,
+  "any_pitched_onset_precision": 0.4638035341922589,
+  "any_pitched_onset_recall": 0.4260721146147772,
+  "any_pitched_onset_offset_f1": 0.16045998663433608,
+  "any_pitched_onset_offset_precision": 0.17170560753136363,
+  "any_pitched_onset_offset_recall": 0.15849588760524927
+ },
+ "date": "2026-10-24"
+}

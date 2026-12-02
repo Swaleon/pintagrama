@@ -1,0 +1,25 @@
+{
+ "system": "tab-baseline",
+ "bench": "guitarset",
+ "clips": 360,
+ "splits": {
+  "train": {
+   "notes": 43506,
+   "string_accuracy": 0.6838137268422746,
+   "chords": 9739,
+   "mean_span": 1.319950713625629,
+   "mean_span_player": 1.348803778622035,
+   "wide_chords": 0.00010267994660642776,
+   "wide_chords_player": 0.002156278878734983
+  },
+  "test": {
+   "notes": 18968,
+   "string_accuracy": 0.5738612399831294,
+   "chords": 3726,
+   "mean_span": 1.2340311325818571,
+   "mean_span_player": 1.310252281266774,
+   "wide_chords": 0.0,
+   "wide_chords_player": 0.001610305958132045
+  }
+ }
+}

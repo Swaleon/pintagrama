@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "_comment": "Nothing about the model, the data or the training is fixed in the code. Targets: bass notes (onset + frame per pitch) and drum hits (onset per class).",
+  "audio": {"sampleRate": 22050, "hop": 256, "fft": 1024, "mels": 96, "fmin": 30, "fmax": 8000},
+  "bass": {"lowMidi": 28, "highMidi": 67, "nameContains": "bass", "minNoteSec": 0.05},
+  "drums": {
+    "nameContains": "drum",
+    "classes": {
+      "kick": [35, 36],
+      "snare": [37, 38, 39, 40],
+      "hihat": [42, 44, 46],
+      "tom": [41, 43, 45, 47, 48, 50],
+      "cymbal": [49, 51, 52, 53, 55, 57, 59]
+    },
+    "outputMidi": {"kick": 36, "snare": 38, "hihat": 42, "tom": 45, "cymbal": 49}
+  },
+  "model": {"convChannels": [16, 32, 48], "recurrent": 128, "layers": 2, "dropout": 0.2},
+  "training": {
+    "cropSeconds": 8.0, "batchSize": 8, "epochs": 30, "learningRate": 0.001, "weightDecay": 0.01,
+    "positiveWeight": 8.0, "stepsPerEpoch": 200, "seed": 1, "validationShare": 0.1
+  },
+  "decode": {"onsetThreshold": 0.5, "frameThreshold": 0.4, "drumThreshold": 0.5, "minGapSec": 0.04},
+  "evaluation": {"onsetToleranceSec": 0.05}
+}

@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "_comment": "How the notes of a whole-mix engine are completed with those of the separated stems. Each rule can be turned off. Measured on babyslakh-v1 (tools/transcription-bench); see CLAUDE.md for the numbers that decide the values.",
+  "bass": {"enabled": true, "ids": ["bass-electric", "double-bass"], "belowPerMinute": 20, "toleranceMs": 60},
+  "drums": {"enabled": true, "id": "drums", "toleranceMs": 50, "onlyBelowShare": 0.7},
+  "other": {"enabled": true, "candidateIds": ["piano"], "targetId": "piano", "toleranceMs": 50}
+}
