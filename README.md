@@ -29,8 +29,6 @@ Proyecto Kotlin multimódulo:
 ./gradlew assembleDebug
 ```
 
-**[Descargar el APK](../../releases/latest)**
-
 ## Licencia
 
 Código bajo licencia [MIT](LICENSE). Recursos de terceros incluidos con su propia licencia:
