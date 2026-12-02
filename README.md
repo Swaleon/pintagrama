@@ -1,7 +1,15 @@
 # Pintagrama
 
 App Android (Kotlin + Jetpack Compose) para escribir partituras en el móvil, con reproducción por SoundFont y un
-motor experimental de transcripción de audio a notación.
+motor experimental de transcripción de audio a notación: cantas, silbas o tocas, y la app escribe lo que oye,
+procesándolo en el propio móvil.
+
+**[Descargar el APK](../../releases/latest)**
+
+<p align="center">
+  <img src="docs/screenshots/editor.png" alt="Editor de partituras con teclado de figuras, alteraciones y modos de escritura" width="260">
+  <img src="docs/screenshots/audio-a-partitura.png" alt="Audio a partitura: opciones de detección, ritmo e instrumento antes de grabar" width="260">
+</p>
 
 ## Estructura
 
