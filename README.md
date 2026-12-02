@@ -21,7 +21,7 @@ Proyecto Kotlin multimódulo:
 ./gradlew assembleDebug
 ```
 
-El APK de cada versión está en [Releases](../../releases).
+**[Descargar el APK](../../releases/latest)**
 
 ## Licencia
 
